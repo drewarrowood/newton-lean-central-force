@@ -1,0 +1,7 @@
+'NewtonCentralForce.angMom_const_of_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewtonCentralForce.area_linear_of_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewtonCentralForce.equal_areas_of_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewtonCentralForce.central_of_crossAcc_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewtonCentralForce.central_of_angMom_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewtonCentralForce.central_of_equal_areas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewtonCentralForce.equal_areas_iff_central' depends on axioms: [propext, Classical.choice, Quot.sound]

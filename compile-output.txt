@@ -1,0 +1,13 @@
+warning: mathlib: repository '/workspace/newton-lean-central-force/.lake/packages/mathlib' has local changes
+✔ [2094/2097] Built NewtonCentralForce.Principia (2.0s)
+ℹ [2095/2097] Built NewtonCentralForce.Axioms (1.6s)
+info: NewtonCentralForce/Axioms.lean:5:0: 'NewtonCentralForce.angMom_const_of_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NewtonCentralForce/Axioms.lean:6:0: 'NewtonCentralForce.area_linear_of_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NewtonCentralForce/Axioms.lean:7:0: 'NewtonCentralForce.equal_areas_of_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NewtonCentralForce/Axioms.lean:8:0: 'NewtonCentralForce.central_of_crossAcc_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NewtonCentralForce/Axioms.lean:9:0: 'NewtonCentralForce.central_of_angMom_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NewtonCentralForce/Axioms.lean:10:0: 'NewtonCentralForce.central_of_equal_areas' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NewtonCentralForce/Axioms.lean:11:0: 'NewtonCentralForce.equal_areas_iff_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2096/2097] Built NewtonCentralForce (1.5s)
+Build completed successfully (2097 jobs).
+exit code: 0
